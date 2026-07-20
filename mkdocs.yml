@@ -1,0 +1,44 @@
+site_name: Production AI Engineering Notes
+site_description: Comprehensive documentation for production AI/ML engineering
+site_author: Murad Alhasan
+site_url: https://muradalhasan.github.io/production-ai-engineering/
+
+repo_name: muradalhasan/production-ai-engineering
+repo_url: https://github.com/muradalhasan/production-ai-engineering
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - toc.integrate
+    - search.suggest
+    - search.highlight
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.emoji
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+  - minify
+
+nav:
+  - Home: index.md
+  - Getting Started:
+    - docs/00-getting-started/README.md
+    - Learning Roadmap: docs/00-getting-started/learning-roadmap.md
+  - Python for Data Science: docs/01-python-for-data-science/README.md
+  - Machine Learning: docs/02-introduction-to-machine-learning/README.md
+  - Deep Learning: docs/08-neural-networks-basics/README.md
+  - Generative AI & LLMs: docs/21-generative-ai-and-llms/README.md
+  - Production & DevOps: docs/13-model-deployment/README.md

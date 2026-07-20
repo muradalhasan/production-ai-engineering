@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "production-ai-engineering"
+version = "1.0.0"
+description = "Comprehensive production AI engineering notes and implementations"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Murad Alhasan", email = "murad@example.com"}
+]
+keywords = ["ai", "ml", "deep-learning", "llm", "production"]
+
+[project.urls]
+Homepage = "https://github.com/muradalhasan/production-ai-engineering"
+Repository = "https://github.com/muradalhasan/production-ai-engineering.git"
+Documentation = "https://github.com/muradalhasan/production-ai-engineering"
+Issues = "https://github.com/muradalhasan/production-ai-engineering/issues"
+
+[tool.setuptools]
+packages = ["code"]
+
+[tool.black]
+line-length = 100
+target-version = ['py38', 'py39', 'py310', 'py311']
+
+[tool.isort]
+profile = "black"
+line_length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py", "*_test.py"]
